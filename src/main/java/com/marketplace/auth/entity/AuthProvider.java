@@ -1,4 +1,9 @@
 package com.marketplace.auth.entity;
 
-public class AuthProvider {
+public enum AuthProvider {
+
+    LOCAL,
+    GOOGLE,
+    GITHUB
+
 }

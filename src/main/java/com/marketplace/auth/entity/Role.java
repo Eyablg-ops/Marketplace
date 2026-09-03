@@ -1,4 +1,9 @@
 package com.marketplace.auth.entity;
 
-public class Role {
+public enum Role {
+
+    USER,
+    SELLER,
+    ADMIN
+
 }

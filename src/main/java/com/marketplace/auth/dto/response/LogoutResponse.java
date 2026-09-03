@@ -1,4 +1,14 @@
-package com.marketplace.auth.dto.request;
+package com.marketplace.auth.dto.response;
 
+import lombok.*;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class LogoutResponse {
+
+    private String message;
+
 }
